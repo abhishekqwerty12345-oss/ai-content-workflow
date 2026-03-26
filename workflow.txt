@@ -1,0 +1,33 @@
+AI Content Workflow
+
+This document outlines my AI-assisted content creation process.
+
+1. Topic Selection
+- Identify high-interest topics in AI, geopolitics, or emerging technologies
+- Focus on relevance, audience curiosity, and long-term value
+
+2. Research Phase
+- Collect information from multiple reliable sources
+- Extract key facts, insights, and narratives
+- Use AI to summarize and organize information
+
+3. Structuring
+- Break content into clear sections
+- Create a logical flow from introduction to conclusion
+- Focus on clarity and engagement
+
+4. Script Development
+- Generate initial drafts using AI assistance
+- Refine for tone, clarity, and pacing
+- Ensure the script is informative and engaging
+
+5. Review & Optimization
+- Perform manual fact-checking
+- Remove redundancy and improve readability
+- Optimize for audience retention
+
+6. Iteration
+- Continuously improve workflow and prompts
+- Update process based on results and feedback
+
+This workflow is continuously evolving.
